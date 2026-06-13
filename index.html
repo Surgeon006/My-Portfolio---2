@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Portfolio 2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="navbar">
+      <div class="logo">Dev<span>Portfolio</span></div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>Hi, I'm Victor</h2>
+          <p>
+            I'm a web developer passionate about creating clean, user-friendly,
+            and responsive websites. Welcome to my digital space where I
+            showcase my latest projects and skills.
+          </p>
+          <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+        <div class="about-image">
+          <!-- Replace with your actual image URL -->
+          <img src="profile.jpg" alt="Victor's Portrait" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Section (Projects) -->
+    <section id="projects" class="projects-section">
+      <h2>My Projects</h2>
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <div class="card">
+          <h3>Flight Booking App</h3>
+          <p>
+            A sleek, modern front-end layout designed for an online flight
+            booking App featuring clean product grids.
+          </p>
+          <a
+            href="https://surgeon006.github.io/Team-Codeville---Aerivia/"
+            class="card-link"
+            >View Project →</a
+          >
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <h3>My Website</h3>
+          <p>A Personal website that talks just about me.</p>
+          <a href="https://surgeon006.github.io/My-Website/" class="card-link"
+            >View Project →</a
+          >
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <h3>HTML challenge website</h3>
+          <p>
+            An HTML challenge website built to demonstrate HTML frontend
+            development skills.
+          </p>
+          <a
+            href="https://surgeon006.github.io/Genesy-Tech-Hub-Challenge-1/"
+            class="card-link"
+            >View Project →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2>Let's Connect</h2>
+      <p>Have a question or want to work together? Drop me a message below!</p>
+
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/xvgrlbbq"
+        method="POST"
+      >
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          rows="2"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 DevPortfolio. All rights reserved. Built by TechSurge.</p>
+    </footer>
+  </body>
+</html>
